@@ -1,0 +1,162 @@
+========================================================================
+ VERSION v1: dice + Go To Jail
+========================================================================
+Graph: 40 vertices, 440 edges
+Long-run probabilities converged in 160 rounds (0.00 s)
+Simulated 1,000,000 turns (0.73 s)
+
+ #  Square                      Graph  Simulated  Diff (pp)
+ 0  Go                          2.29%      2.28%     -0.009
+ 1  Mediterranean Avenue        2.31%      2.30%     -0.007
+ 2  Community Chest             2.33%      2.32%     -0.014
+ 3  Baltic Avenue               2.36%      2.37%     +0.013
+ 4  Income Tax                  2.32%      2.34%     +0.017
+ 5  Reading Railroad            2.30%      2.31%     +0.014
+ 6  Oriental Avenue             2.29%      2.27%     -0.019
+ 7  Chance                      2.29%      2.28%     -0.014
+ 8  Vermont Avenue              2.30%      2.28%     -0.021
+ 9  Connecticut Avenue          2.31%      2.33%     +0.024
+10  Jail / Just Visiting        5.00%      5.02%     +0.017
+11  St. Charles Place           2.31%      2.31%     +0.001
+12  Electric Company            2.39%      2.39%     +0.005
+13  States Avenue               2.46%      2.47%     +0.011
+14  Virginia Avenue             2.53%      2.51%     -0.026
+15  Pennsylvania Railroad       2.61%      2.59%     -0.018
+16  St. James Place             2.70%      2.71%     +0.006
+17  Community Chest             2.80%      2.80%     +0.008
+18  Tennessee Avenue            2.76%      2.76%     +0.001
+19  New York Avenue             2.73%      2.73%     +0.003
+20  Free Parking                2.71%      2.69%     -0.013
+21  Kentucky Avenue             2.69%      2.69%     +0.004
+22  Chance                      2.67%      2.68%     +0.008
+23  Indiana Avenue              2.64%      2.66%     +0.015
+24  Illinois Avenue             2.68%      2.66%     -0.020
+25  B&O Railroad                2.70%      2.70%     -0.003
+26  Atlantic Avenue             2.71%      2.71%     +0.003
+27  Ventnor Avenue              2.71%      2.72%     +0.010
+28  Water Works                 2.70%      2.69%     -0.012
+29  Marvin Gardens              2.69%      2.72%     +0.025
+30  Go To Jail                  0.00%      0.00%     +0.000
+31  Pacific Avenue              2.69%      2.68%     -0.003
+32  North Carolina Avenue       2.61%      2.59%     -0.020
+33  Community Chest             2.54%      2.54%     -0.005
+34  Pennsylvania Avenue         2.47%      2.46%     -0.005
+35  Short Line                  2.39%      2.41%     +0.022
+36  Chance                      2.30%      2.29%     -0.008
+37  Park Place                  2.20%      2.21%     +0.006
+38  Luxury Tax                  2.24%      2.26%     +0.013
+39  Boardwalk                   2.27%      2.27%     -0.004
+
+Largest difference: 0.026 percentage points; total variation distance: 0.0022
+
+Top 5 squares (heap):
+  1. Jail / Just Visiting (10)      5.00%
+  2. Community Chest (17)           2.80%
+  3. Tennessee Avenue (18)          2.76%
+  4. New York Avenue (19)           2.73%
+  5. Atlantic Avenue (26)           2.71%
+
+Fewest turns from Go (BFS):
+  Jail / Just Visiting    1 turn(s): Go -> Jail / Just Visiting
+  Illinois Avenue         2 turn(s): Go -> Electric Company -> Illinois Avenue
+  Boardwalk               4 turn(s): Go -> Baltic Avenue -> Pennsylvania Railroad -> Ventnor Avenue -> Boardwalk
+  Squares that can never be the end of a turn: Go To Jail
+
+Chance of landing on Boardwalk within the first n turns (DFS):
+  n = 1:   0.00%
+  n = 2:   0.00%
+  n = 3:   0.00%
+  n = 4:   0.52%
+
+========================================================================
+ VERSION v2: dice + Go To Jail + Chance/Community Chest cards
+========================================================================
+Graph: 40 vertices, 623 edges
+Long-run probabilities converged in 117 rounds (0.00 s)
+Simulated 1,000,000 turns (0.81 s)
+
+ #  Square                      Graph  Simulated  Diff (pp)
+ 0  Go                          3.11%      3.11%     +0.000
+ 1  Mediterranean Avenue        2.15%      2.16%     +0.010
+ 2  Community Chest             1.90%      1.87%     -0.030
+ 3  Baltic Avenue               2.19%      2.20%     +0.011
+ 4  Income Tax                  2.35%      2.36%     +0.013
+ 5  Reading Railroad            2.99%      2.98%     -0.013
+ 6  Oriental Avenue             2.29%      2.30%     +0.013
+ 7  Chance                      0.88%      0.94%     +0.061
+ 8  Vermont Avenue              2.35%      2.36%     +0.013
+ 9  Connecticut Avenue          2.33%      2.30%     -0.033
+10  Jail / Just Visiting        5.90%      5.89%     -0.011
+11  St. Charles Place           2.74%      2.74%     +0.005
+12  Electric Company            2.63%      2.63%     +0.005
+13  States Avenue               2.39%      2.39%     +0.006
+14  Virginia Avenue             2.47%      2.47%     +0.005
+15  Pennsylvania Railroad       2.92%      2.88%     -0.034
+16  St. James Place             2.78%      2.80%     +0.020
+17  Community Chest             2.57%      2.59%     +0.019
+18  Tennessee Avenue            2.92%      2.91%     -0.009
+19  New York Avenue             3.07%      3.07%     -0.005
+20  Free Parking                2.87%      2.89%     +0.019
+21  Kentucky Avenue             2.83%      2.81%     -0.020
+22  Chance                      1.05%      1.04%     -0.009
+23  Indiana Avenue              2.74%      2.74%     +0.005
+24  Illinois Avenue             3.19%      3.18%     -0.008
+25  B&O Railroad                3.06%      3.08%     +0.016
+26  Atlantic Avenue             2.71%      2.72%     +0.017
+27  Ventnor Avenue              2.68%      2.65%     -0.025
+28  Water Works                 2.81%      2.81%     -0.003
+29  Marvin Gardens              2.59%      2.60%     +0.009
+30  Go To Jail                  0.00%      0.00%     +0.000
+31  Pacific Avenue              2.69%      2.69%     +0.000
+32  North Carolina Avenue       2.63%      2.63%     -0.004
+33  Community Chest             2.38%      2.38%     +0.005
+34  Pennsylvania Avenue         2.51%      2.52%     +0.009
+35  Short Line                  2.45%      2.47%     +0.022
+36  Chance                      0.87%      0.83%     -0.041
+37  Park Place                  2.20%      2.19%     -0.010
+38  Luxury Tax                  2.19%      2.18%     -0.017
+39  Boardwalk                   2.65%      2.63%     -0.013
+
+Largest difference: 0.061 percentage points; total variation distance: 0.0028
+
+Top 5 squares (heap):
+  1. Jail / Just Visiting (10)      5.90%
+  2. Illinois Avenue (24)           3.19%
+  3. Go (0)                         3.11%
+  4. New York Avenue (19)           3.07%
+  5. B&O Railroad (25)              3.06%
+
+Fewest turns from Go (BFS):
+  Jail / Just Visiting    1 turn(s): Go -> Jail / Just Visiting
+  Illinois Avenue         1 turn(s): Go -> Illinois Avenue
+  Boardwalk               1 turn(s): Go -> Boardwalk
+  Squares that can never be the end of a turn: Go To Jail
+
+Chance of landing on Boardwalk within the first n turns (DFS):
+  n = 1:   1.04%
+  n = 2:   1.24%
+  n = 3:   1.88%
+  n = 4:   2.99%
+
+========================================================================
+ IMPROVEMENT: v1 -> v2 (effect of adding the cards)
+========================================================================
+Largest increases:
+  Jail / Just Visiting (10)      5.00% ->  5.90%
+  Go (0)                         2.29% ->  3.11%
+  Reading Railroad (5)           2.30% ->  2.99%
+  Illinois Avenue (24)           2.68% ->  3.19%
+  St. Charles Place (11)         2.31% ->  2.74%
+  Boardwalk (39)                 2.27% ->  2.65%
+Largest decreases:
+  Chance (22)                    2.67% ->  1.05%
+  Chance (36)                    2.30% ->  0.87%
+  Chance (7)                     2.29% ->  0.88%
+  Community Chest (2)            2.33% ->  1.90%
+
+Fewest turns from Go to Boardwalk: 4 (v1) -> 1 (v2)
+Chance of Boardwalk within 3 turns:   0.00% (v1) ->   1.88% (v2)
+Chance of Boardwalk within 4 turns:   0.52% (v1) ->   2.99% (v2)
+
+Saved /home/claude/monopoly_project/results/probabilities.csv
+Saved /home/claude/monopoly_project/results/landing_probabilities.png
