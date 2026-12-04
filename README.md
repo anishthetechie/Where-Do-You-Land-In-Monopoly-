@@ -1,6 +1,6 @@
 # Where Do You Land in Monopoly? The Board as a Weighted Directed Graph
 
-CS 313E Term Project: Anish and Win
+CS Term Project: Anish and Win
 
 The program models the 40 squares of a Monopoly board as a weighted directed graph.
 An edge i → j means a player on square i can end the turn on square j, and its weight
