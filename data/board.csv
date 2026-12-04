@@ -1,0 +1,41 @@
+index,name,type,group
+0,Go,corner,
+1,Mediterranean Avenue,property,Brown
+2,Community Chest,chest,
+3,Baltic Avenue,property,Brown
+4,Income Tax,tax,
+5,Reading Railroad,railroad,Railroad
+6,Oriental Avenue,property,Light Blue
+7,Chance,chance,
+8,Vermont Avenue,property,Light Blue
+9,Connecticut Avenue,property,Light Blue
+10,Jail / Just Visiting,corner,
+11,St. Charles Place,property,Pink
+12,Electric Company,utility,Utility
+13,States Avenue,property,Pink
+14,Virginia Avenue,property,Pink
+15,Pennsylvania Railroad,railroad,Railroad
+16,St. James Place,property,Orange
+17,Community Chest,chest,
+18,Tennessee Avenue,property,Orange
+19,New York Avenue,property,Orange
+20,Free Parking,corner,
+21,Kentucky Avenue,property,Red
+22,Chance,chance,
+23,Indiana Avenue,property,Red
+24,Illinois Avenue,property,Red
+25,B&O Railroad,railroad,Railroad
+26,Atlantic Avenue,property,Yellow
+27,Ventnor Avenue,property,Yellow
+28,Water Works,utility,Utility
+29,Marvin Gardens,property,Yellow
+30,Go To Jail,gotojail,
+31,Pacific Avenue,property,Green
+32,North Carolina Avenue,property,Green
+33,Community Chest,chest,
+34,Pennsylvania Avenue,property,Green
+35,Short Line,railroad,Railroad
+36,Chance,chance,
+37,Park Place,property,Dark Blue
+38,Luxury Tax,tax,
+39,Boardwalk,property,Dark Blue

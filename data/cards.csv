@@ -1,0 +1,33 @@
+deck,text,effect
+chance,Advance to Boardwalk,ADVANCE:39
+chance,Advance to Go,ADVANCE:0
+chance,Advance to Illinois Avenue,ADVANCE:24
+chance,Advance to St. Charles Place,ADVANCE:11
+chance,Advance to the nearest Railroad,NEAREST:railroad
+chance,Advance to the nearest Railroad,NEAREST:railroad
+chance,Advance to the nearest Utility,NEAREST:utility
+chance,Bank pays you dividend of $50,NONE
+chance,Get Out of Jail Free,NONE
+chance,Go Back 3 Spaces,BACK:3
+chance,Go to Jail,JAIL
+chance,Make general repairs on all your property,NONE
+chance,Speeding fine $15,NONE
+chance,Take a trip to Reading Railroad,ADVANCE:5
+chance,You have been elected Chairman of the Board,NONE
+chance,Your building loan matures,NONE
+chest,Advance to Go,ADVANCE:0
+chest,Bank error in your favor,NONE
+chest,Doctor's fee,NONE
+chest,From sale of stock you get $50,NONE
+chest,Get Out of Jail Free,NONE
+chest,Go to Jail,JAIL
+chest,Holiday fund matures,NONE
+chest,Income tax refund,NONE
+chest,It is your birthday,NONE
+chest,Life insurance matures,NONE
+chest,Pay hospital fees,NONE
+chest,Pay school fees,NONE
+chest,Receive $25 consultancy fee,NONE
+chest,You are assessed for street repairs,NONE
+chest,You have won second prize in a beauty contest,NONE
+chest,You inherit $100,NONE
